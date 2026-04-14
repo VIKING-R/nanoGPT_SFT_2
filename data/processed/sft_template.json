@@ -1,0 +1,6 @@
+{
+  "prompt_template": "### 指令：{instruction}\n### 输入：{input}\n### 输出：{output}",
+  "infer_prefix_template": "### 指令：{instruction}\n### 输入：{input}\n### 输出：",
+  "eot_token": 50256,
+  "vocab_size": 50257
+}

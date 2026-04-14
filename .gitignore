@@ -1,0 +1,10 @@
+weights/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+.venv/
+venv/

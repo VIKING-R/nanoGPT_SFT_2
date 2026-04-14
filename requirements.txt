@@ -1,0 +1,9 @@
+#库
+torch
+torchvision
+torchaudio
+tiktoken
+numpy
+requests
+wandb
+tqdm

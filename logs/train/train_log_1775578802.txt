@@ -1,0 +1,83 @@
+============================================================
+nanoGPT SFT 微调启动
+项目根目录: E:\Project\nanoGPT_SFT
+数据集路径: E:\Project\nanoGPT_SFT\data\processed
+权重保存路径: E:\Project\nanoGPT_SFT\weights\finetuned
+日志保存路径: E:\Project\nanoGPT_SFT\logs\train
+设备: cuda, 精度: float16
+模型: gpt2-large, 批次大小: 2, 梯度累积: 4
+============================================================
+正在加载 gpt2-large 预训练权重...
+训练开始！
+step 0: train loss 2.2146, val loss 2.2077, lr 0.00000000
+step 0: loss 2.0586, 耗时 9345.45ms
+step 20: loss 1.7824, 耗时 6588.13ms
+step 40: loss 1.2516, 耗时 6887.73ms
+step 60: loss 1.0032, 耗时 7013.01ms
+step 80: loss 0.7713, 耗时 6853.55ms
+step 100: loss 0.5276, 耗时 6579.79ms
+step 120: loss 0.4182, 耗时 6584.38ms
+step 140: loss 0.2074, 耗时 5906.01ms
+step 160: loss 0.2629, 耗时 6892.88ms
+step 180: loss 0.2527, 耗时 6877.45ms
+step 200: train loss 0.1628, val loss 0.3205, lr 0.00000994
+权重已保存至: E:\Project\nanoGPT_SFT\weights\finetuned\sft_ckpt_200.pt
+step 200: loss 0.1477, 耗时 59942.77ms
+step 220: loss 0.1343, 耗时 7006.30ms
+step 240: loss 0.1360, 耗时 7014.26ms
+step 260: loss 0.0699, 耗时 7062.15ms
+step 280: loss 0.0991, 耗时 22166.71ms
+step 300: loss 0.0539, 耗时 7010.03ms
+step 320: loss 0.0621, 耗时 6996.97ms
+step 340: loss 0.0340, 耗时 7151.68ms
+step 360: loss 0.0929, 耗时 6988.48ms
+step 380: loss 0.0520, 耗时 6997.38ms
+step 400: train loss 0.0659, val loss 0.2268, lr 0.00000946
+权重已保存至: E:\Project\nanoGPT_SFT\weights\finetuned\sft_ckpt_400.pt
+step 400: loss 0.0532, 耗时 61377.51ms
+step 420: loss 0.0666, 耗时 7012.37ms
+step 440: loss 0.0511, 耗时 6984.14ms
+step 460: loss 0.0482, 耗时 6987.70ms
+step 480: loss 0.0663, 耗时 7012.55ms
+step 500: loss 0.0878, 耗时 6995.56ms
+step 520: loss 0.0755, 耗时 7744.50ms
+step 540: loss 0.0516, 耗时 6999.93ms
+step 560: loss 0.0655, 耗时 6683.90ms
+step 580: loss 0.0498, 耗时 7003.69ms
+step 600: train loss 0.0431, val loss 0.2382, lr 0.00000855
+权重已保存至: E:\Project\nanoGPT_SFT\weights\finetuned\sft_ckpt_600.pt
+step 600: loss 0.0366, 耗时 65117.79ms
+step 620: loss 0.0466, 耗时 6991.29ms
+step 640: loss 0.0623, 耗时 6785.78ms
+step 660: loss 0.0547, 耗时 6732.76ms
+step 680: loss 0.0377, 耗时 6905.71ms
+step 700: loss 0.0595, 耗时 6982.67ms
+step 720: loss 0.0554, 耗时 7015.39ms
+step 740: loss 0.0304, 耗时 8365.12ms
+step 760: loss 0.0300, 耗时 8135.41ms
+step 780: loss 0.0541, 耗时 7083.76ms
+step 800: train loss 0.0362, val loss 0.2423, lr 0.00000731
+权重已保存至: E:\Project\nanoGPT_SFT\weights\finetuned\sft_ckpt_800.pt
+step 800: loss 0.0237, 耗时 60555.07ms
+step 820: loss 0.0429, 耗时 7001.27ms
+step 840: loss 0.0499, 耗时 57243.51ms
+step 860: loss 0.0221, 耗时 8180.17ms
+step 880: loss 0.0282, 耗时 7011.97ms
+step 900: loss 0.0470, 耗时 6983.97ms
+step 920: loss 0.0505, 耗时 6919.08ms
+step 940: loss 0.0403, 耗时 6989.31ms
+step 960: loss 0.0328, 耗时 7139.42ms
+step 980: loss 0.0315, 耗时 7016.65ms
+step 1000: train loss 0.0320, val loss 0.2309, lr 0.00000587
+权重已保存至: E:\Project\nanoGPT_SFT\weights\finetuned\sft_ckpt_1000.pt
+step 1000: loss 0.0240, 耗时 61086.58ms
+step 1020: loss 0.0380, 耗时 7160.44ms
+step 1040: loss 0.0267, 耗时 6992.30ms
+step 1060: loss 0.0272, 耗时 7021.48ms
+step 1080: loss 0.0251, 耗时 7033.33ms
+step 1100: loss 0.0171, 耗时 6862.42ms
+step 1120: loss 0.0334, 耗时 6987.36ms
+step 1140: loss 0.0294, 耗时 7197.03ms
+step 1160: loss 0.0468, 耗时 6830.44ms
+step 1180: loss 0.0561, 耗时 6997.75ms
+step 1200: train loss 0.0281, val loss 0.2389, lr 0.00000440
